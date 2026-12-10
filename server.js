@@ -10,7 +10,15 @@ const SERVICES = [
   { id:"aurealis", name:"AUREALIS OMNIA", url:"https://aurealis-omnia.onrender.com", health:"/health", kind:"specialist-ai" },
   { id:"ionos", name:"IONOS-KI", url:"https://ionos-ki.onrender.com", health:"/health", kind:"ai-provider" },
   { id:"ionos-ai", name:"IONOS-AI", url:"https://ionos-ai.onrender.com", health:"/", kind:"ai-platform" },
-  { id:"ultima-portal", name:"ULTIMA Central Portal", url:"https://ultima-central-45ne.onrender.com", health:"/", kind:"portal" }
+  { id:"ultima-portal", name:"ULTIMA Central Portal", url:"https://ultima-central-45ne.onrender.com", health:"/", kind:"portal" },
+  { id:"ionos-7", name:"IONOS-7", url:"https://ionos-7.onrender.com", health:"/", kind:"ai-platform" },
+  { id:"ionos-8", name:"IONOS-8", url:"https://ionos-8.onrender.com", health:"/", kind:"ai-platform" },
+  { id:"quantum-ai", name:"Quantum.AI", url:"https://quantum-ai-zeah.onrender.com", health:"/", kind:"ai-platform" },
+  { id:"quantum-ultra", name:"Quantum KI Ultra Pro V2", url:"https://quantum-ki-ultra-pro-v2-renewed.onrender.com", health:"/", kind:"ai-platform" },
+  { id:"quantum-chat", name:"QuantumAI-Chat", url:"https://quantumai-chat.onrender.com", health:"/", kind:"ai-chat" },
+  { id:"ultraki", name:"UltraKI.AI", url:"https://ultraki-ai.onrender.com", health:"/", kind:"ai-platform" },
+  { id:"aurealis-shopping", name:"AUREALIS Shopping AI", url:"https://aurealis-shopping-ai.onrender.com", health:"/", kind:"specialist-ai" },
+  { id:"aurealis-studio", name:"Aurealis Creative AI Studio", url:"https://aurelis-creative-ai-studio.onrender.com", health:"/", kind:"creative-ai" }
 ];
 const rate = new Map();
 
