@@ -41,7 +41,7 @@ export default function Integrations(){
     finally{setBusy(false);}
   };
   const onlineCount=services.filter(s=>s.status==='online').length;
-  return <section className={styles.wrap}>
+  return <section id="ki-integrationen" className={styles.wrap}>
     <div className={styles.header}>
       <div><div className={styles.kicker}>SERVICE FABRIC / SECURE CONNECTIVITY</div><h2>KI-Service-Zentrale</h2><p>Offline lokal testen oder Online-Verbindungen zu deinen vorhandenen KI-Diensten prüfen.</p></div>
       <button className={styles.refresh} onClick={refresh} disabled={loading}><RefreshCw size={16}/>{loading?'Prüfe …':'Verbindungen prüfen'}</button>
