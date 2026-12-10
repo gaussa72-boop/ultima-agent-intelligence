@@ -1,7 +1,7 @@
 (()=>{'use strict';
 if(window.__ULTIMA_SITE_SHELL__)return;window.__ULTIMA_SITE_SHELL__=true;
 const script=document.currentScript;const base=new URL('.',script.src).href;
-const registryUrl=new URL('sites.json',base).href;
+const registryUrl='https://raw.githubusercontent.com/gaussa72-boop/Quantum-Shield/main/sites.json';
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('ultima-site-shell.css',base).href;document.head.appendChild(style);
 const root=document.createElement('div');root.id='ultima-site-shell';document.body.prepend(root);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
