@@ -48,7 +48,7 @@ async function probe(service) {
     return {
       ...service, status:response.ok ? "online" : "offline",
       httpStatus:response.status, latencyMs:Date.now()-started,
-      detail:meta.project || meta.service || meta.status || (response.ok ? "Antwort erhalten" : "HTTP " + response.status),
+      detail:meta.project || meta.service || meta.status || (service.health === "/" ? "Web-Endpunkt erreichbar; KI-Modellstatus nicht separat geprüft" : (response.ok ? "Health-Check OK" : "HTTP " + response.status)),
       aiConfigured:typeof meta.ai_configured === "boolean" ? meta.ai_configured :
         (typeof meta.openai_configured === "boolean" ? meta.openai_configured : null),
       database:meta.database || null, provider:meta.provider || null, model:meta.model || null
