@@ -7,6 +7,7 @@ import {
   X, Zap
 } from 'lucide-react';
 import styles from './App.module.css';
+import Integrations from './Integrations';
 
 type Agent = { id: number; name: string; role: string; category: string; icon: React.ElementType; status: 'Active' | 'Standby' | 'Paused'; tasks: number; description: string };
 
@@ -36,7 +37,7 @@ const initialAgents: Agent[] = [
 const nav = [
   {label:'Command Center',icon:Command}, {label:'Agenten-Flotte',icon:Bot},
   {label:'Multi-Agent Studio',icon:Network}, {label:'Workflow Builder',icon:Workflow},
-  {label:'System Monitor',icon:Activity}, {label:'Sicherheitscenter',icon:ShieldCheck},
+  {label:'KI-Integrationen',icon:Cpu}, {label:'System Monitor',icon:Activity}, {label:'Sicherheitscenter',icon:ShieldCheck},
   {label:'Architektur',icon:GitBranch}, {label:'Admin Control',icon:Settings2},
 ];
 
@@ -71,10 +72,11 @@ export default function Home() {
     </aside>
     {mobileNav&&<button aria-label="Menü schließen" className={styles.scrim} onClick={()=>setMobileNav(false)}/>}
     <main className={styles.main}>
-      <header className={styles.topbar}><button className={styles.mobileMenu} onClick={()=>setMobileNav(true)}><Menu size={20}/></button><div className={styles.breadcrumb}>ULTIMA <span>/</span> <b>{section}</b></div><div className={styles.topActions}><div className={styles.environment}><i/> LOCAL DEMO ENVIRONMENT</div><button className={styles.iconButton} title="Benachrichtigungen"><Radio size={17}/></button><button className={styles.iconButton} title="Einstellungen" onClick={()=>setSection('Admin Control')}><Settings2 size={17}/></button></div></header>
+      <header className={styles.topbar}><button className={styles.mobileMenu} onClick={()=>setMobileNav(true)}><Menu size={20}/></button><div className={styles.breadcrumb}>ULTIMA <span>/</span> <b>{section}</b></div><div className={styles.topActions}><button className={styles.environment} onClick={()=>setSection('KI-Integrationen')}><i/> OFFLINE / ONLINE SERVICES <ArrowUpRight size={12}/></button><button className={styles.iconButton} title="Benachrichtigungen"><Radio size={17}/></button><button className={styles.iconButton} title="Einstellungen" onClick={()=>setSection('Admin Control')}><Settings2 size={17}/></button></div></header>
       <div className={styles.content}>
         <section className={styles.hero}><div className={styles.heroGlow}/><div className={styles.heroCopy}><div className={styles.eyebrow}><span/> AUTONOMOUS INTELLIGENCE NETWORK <span className={styles.version}>V 1.0 / PREVIEW</span></div><h1>{section==='Command Center'?'Command the':section==='Agenten-Flotte'?'Meet your':'Explore the'} <em>intelligence.</em></h1><p>Ein koordiniertes Agenten-Ökosystem. Ein Kontrollzentrum. Volle Transparenz über jeden Schritt.</p><div className={styles.heroButtons}><button className={styles.primaryButton} onClick={()=>setShowComposer(true)}><Plus size={16}/> Neuen Auftrag starten</button><button className={styles.ghostButton} onClick={()=>setSection('Multi-Agent Studio')}><Network size={16}/> Agenten koordinieren</button></div></div><div className={styles.heroOrb}><div className={`${styles.orbRing} ${styles.ring1}`}/><div className={`${styles.orbRing} ${styles.ring2}`}/><div className={`${styles.orbRing} ${styles.ring3}`}/><div className={styles.orbCore}><BrainCircuit size={45}/><span>AUREALIS</span></div><div className={`${styles.orbSatellite} ${styles.sat1}`}/><div className={`${styles.orbSatellite} ${styles.sat2}`}/><div className={`${styles.orbSatellite} ${styles.sat3}`}/></div><div className={styles.heroFoot}><span><i/> ORCHESTRATOR READY</span><span>20 SPECIALIZED AGENTS</span><span>HUMAN-IN-THE-LOOP</span></div></section>
 
+        {section==='KI-Integrationen' && <Integrations/>}
         <div className={styles.metrics}><Metric label="AGENTEN GESAMT" value="20" detail="Spezialisierte Rollen" icon={<Bot/>}/><Metric label="AKTIVE AGENTEN" value={String(active).padStart(2,'0')} detail="Lokaler Demo-Zustand" icon={<Activity/>}/><Metric label="OFFENE TASKS" value={String(runningTasks).padStart(2,'0')} detail="Zugewiesene Demo-Aufgaben" icon={<Layers3/>}/><Metric label="SICHERHEIT" value="GUARDED" detail="Freigaben erforderlich" icon={<ShieldCheck/>}/></div>
 
         <div className={styles.sectionHeading}><div><div className={styles.eyebrow}>INTELLIGENCE GRID / 001</div><h2>Agenten-Flotte</h2><p>Wähle einen Spezialisten, prüfe seinen Status und steuere seine Demo-Ausführung.</p></div><button className={styles.textButton} onClick={()=>setSection('Agenten-Flotte')}>Alle Agenten ansehen <ArrowUpRight size={15}/></button></div>
