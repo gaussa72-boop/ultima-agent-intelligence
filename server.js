@@ -62,7 +62,7 @@ const server = http.createServer(async (req,res) => {
   }
   if (origin && !ALLOWED_ORIGINS.has(origin)) return send(res,403,{error:"origin_not_allowed"},"null");
   const url = new URL(req.url || "/", "http://localhost");
-  if (req.method==="GET" && url.pathname==="/health") return send(res,200,{status:"ok",service:"ULTIMA Agent Gateway",version:"1.0"});
+  if (req.method==="GET" && (url.pathname==="/" || url.pathname==="/health")) return send(res,200,{status:"ok",service:"ULTIMA Agent Gateway",version:"1.0"},origin);
   if (req.method==="GET" && url.pathname==="/api/services") {
     const results = await Promise.all(SERVICES.map(probe));
     return send(res,200,{checkedAt:new Date().toISOString(),services:results},origin);
