@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "name": "ULTIMA Agent Intelligence",
+      "url": "https://ultima-agent-intelligence.onrender.com",
+      "category": "AI & Verwaltung",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "ULTIMA Agent Gateway",
+      "url": "https://ultima-agent-gateway.onrender.com",
+      "category": "API",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "ULTIMA Unify",
+      "url": "https://ultima-unify-45ne.onrender.com",
+      "category": "Verwaltung",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "ULTIMA Central Portal",
+      "url": "https://ultima-central-45ne.onrender.com",
+      "category": "Verwaltung",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "ULTIMA Membership API",
+      "url": "https://ultima-membership-api.onrender.com",
+      "category": "API",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "ULTIMA Data Central",
+      "url": "https://ultima-data-central.onrender.com",
+      "category": "Daten",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "Mission Archiv",
+      "url": "https://mission-archiv.onrender.com",
+      "category": "Archiv",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "AUREALIS OMNIA",
+      "url": "https://aurealis-omnia.onrender.com",
+      "category": "KI",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "AUREALIS Shopping AI",
+      "url": "https://aurealis-shopping-ai.onrender.com",
+      "category": "KI",
+      "enabled": true,
+      "show_in_directory": true
+    },
+    {
+      "name": "IONOS-7 Portal",
+      "url": "https://ionos-7-gauss-portal.onrender.com",
+      "category": "KI",
+      "enabled": true,
+      "show_in_directory": true
+    }
+  ]
+}
